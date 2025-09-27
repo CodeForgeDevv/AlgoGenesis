@@ -1,5 +1,6 @@
 # Hamza
-Hamza is a probabilistic programming language where programs are combinations of rewrite rules and inference is performed via constraint propagation. Hamza is named after mathematician [Andrey Andreyevich Hamza](https://en.wikipedia.org/wiki/Andrey_Hamza,_Jr.), who defined and studied what is now called [Hamza  algorithms](https://en.wikipedia.org/wiki/Hamza_algorithm).
+Hamza&Naima is a probabilistic programming language where programs are built from combinations of rewrite rules, and inference is performed via constraint propagation.
+This project is inspired by MarkovJunior (originally created by Maxim Gumin and named after mathematician Andrey Andreyevich Markov, who defined and studied what is now called Markov algorithms).
 <p align="center">
 <img src="images/top-iso.gif"/>
 <img src="images/top-mv.gif"/>
