@@ -1,5 +1,5 @@
 # CodeForge
-Naima is a probabilistic programming language where programs are built from combinations of rewrite rules, and inference is performed via constraint propagation.
+CodeForgeNaima is a probabilistic programming language where programs are built from combinations of rewrite rules, and inference is performed via constraint propagation.
 This project is inspired by MarkovJunior (originally created by Maxim Gumin and named after mathematician Andrey Andreyevich Markov, who defined and studied what is now called Markov algorithms).
 <p align="center">
 <img src="images/top-iso.gif"/>
