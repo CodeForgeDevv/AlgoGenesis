@@ -1,12 +1,12 @@
 # CodeForge
-CodeForgeNaima is a probabilistic programming language where programs are built from combinations of rewrite rules, and inference is performed via constraint propagation.
+CodeForgeHamza is a probabilistic programming language where programs are built from combinations of rewrite rules, and inference is performed via constraint propagation.
 This project is inspired by MarkovJunior (originally created by Maxim Gumin and named after mathematician Andrey Andreyevich Markov, who defined and studied what is now called Markov algorithms).
 <p align="center">
 <img src="images/top-iso.gif"/>
 <img src="images/top-mv.gif"/>
 </p>
 
-In its basic form, a Naima program is an ordered list of rewrite rules. For example, [MazeBacktracker](models/MazeBacktracker.xml) (animation on the left below) is a list of 2 rewrite rules:
+In its basic form, a Hamza program is an ordered list of rewrite rules. For example, [MazeBacktracker](models/MazeBacktracker.xml) (animation on the left below) is a list of 2 rewrite rules:
 1. `RBB=GGR` or "replace red-black-black with green-green-red".
 2. `RGG=WWR` or "replace red-green-green with white-white-red".
 
